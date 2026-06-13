@@ -501,7 +501,7 @@ Users can download a detailed water quality report after each analysis.
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Water-Quality-Classification.git
+git clone https://github.com/sanilshah01/AI-Powered-Water-Quality-Classification-System.git
 
 cd Water-Quality-Classification
 ```
