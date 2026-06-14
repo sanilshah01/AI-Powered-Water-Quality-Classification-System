@@ -542,6 +542,11 @@ in your browser.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 About Me
 
-### Sanil Shah
+**Sanil Shah**
+
+📧 **Email:** sanilshah4969@gmail.com  
+🔗 **LinkedIn:** [Sanil Shah](https://www.linkedin.com/in/sanilshah-data/)
+
+---
